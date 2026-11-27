@@ -86,7 +86,9 @@ Finally, I will examine feature importance to see how much match overlap contrib
 
 ## Hypotheses
 H0: The lifespan of political trends does not differ between match times and non-match times.
+
 H1: Political trends that overlap with major football matches stay on the trending list for a shorter time.
+
 H2: The loss of visibility on match nights is larger for political topics than for other non-sports topics.
 
 As an additional question, I check whether this effect gets weaker as the elections approach. In other words, does politics become harder to push aside during the campaign?
