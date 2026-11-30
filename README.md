@@ -154,5 +154,7 @@ Following Djourelova and Durante (2022), another possible extension would be to 
 pip install -r requirements.txt
 
 python src/load_trends.py      # merges the 12 monthly trend files and checks data quality
+
 python src/extract_topics.py   # lists every topic that reached the top 10
+
 python src/rule_labels.py      # rule-based first pass of political labeling
