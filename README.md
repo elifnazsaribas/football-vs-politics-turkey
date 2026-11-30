@@ -140,6 +140,7 @@ Following Djourelova and Durante (2022), another possible extension would be to 
 - Tweet counts are missing for most topics, which makes it difficult to measure the actual volume of discussion.
 - Twitter users are not necessarily representative of the general population.
 
+
 ## References
 
 - Djourelova, M., & Durante, R. (2022). Media attention and strategic timing in politics: Evidence from U.S. presidential executive orders. *American Journal of Political Science*, 66(4), 813–834.
@@ -148,3 +149,10 @@ Following Djourelova and Durante (2022), another possible extension would be to 
 - Lorenz-Spreen, P., Mønsted, B. M., Hövel, P., & Lehmann, S. (2019). Accelerating dynamics of collective attention. *Nature Communications*, 10, 1759.
 - Najafi, A., Mugurtay, N., Zouzou, Y., Demirci, E., Demirkiran, S., Karadeniz, H. A., & Varol, O. (2024). First public dataset to study 2023 Turkish general election. *Scientific Reports*, 14, 8794.
 
+## How to run
+
+pip install -r requirements.txt
+
+python src/load_trends.py      # merges the 12 monthly trend files and checks data quality
+python src/extract_topics.py   # lists every topic that reached the top 10
+python src/rule_labels.py      # rule-based first pass of political labeling
