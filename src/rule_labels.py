@@ -82,6 +82,8 @@ PARTY_SUBSTRINGS = [
 ]
 # Abbreviations: must start a word ("CHP'nin", "#AKPilinizBİTTİ", "Hdpkk").
 PARTY_PREFIXES = ["akp", "chp", "mhp", "hdp"]
+# Ordinary words that start like a party abbreviation (the surname Akpınar)
+NOT_PARTY_WORDS = ("akpinar",)
 
 # Well-known politicians whose surname alone is enough (as the start of a word).
 # Left out on purpose: surnames that are common words or part of common words
@@ -146,7 +148,7 @@ def match_topic(topic, names, handles):
         if key in norm:
             return f"party:{key}"
     for key in PARTY_PREFIXES:
-        if any(t.startswith(key) for t in toks):
+        if any(t.startswith(key) and not t.startswith(NOT_PARTY_WORDS) for t in toks):
             return f"party:{key}"
     return None
 
