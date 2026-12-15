@@ -1,0 +1,501 @@
+id,topic,category,llm_labels,label_source
+1,#FenerinPaşasıVAR,sports,sports,llm
+2,TürkStandardları Enstitüsü,other,other,llm
+3,agrubu acıklamabekliyor,political,political,llm
+4,#eskidekaldı,other,other,llm
+5,Biriyilik Birfidan,other,other,llm
+6,EmirCanİğrek Partiİptal,political,political,llm
+7,#DünyaBu,other,other,llm
+8,#SusaKatliamı,political,political,llm
+9,netblu fbhediyesi,other,other,llm
+10,Melo,sports,sports,llm
+11,Depay,sports,sports,llm
+12,Welinton,sports,sports,llm
+13,Yakup Türkal,unclear,unclear,llm
+14,Renewable EnergyToken,other,other,llm
+15,EY ARKADAŞIM,other,other,llm
+16,#konuşuyoruz,other,other,llm
+17,emrecan,sports,sports,llm
+18,Ziraat Türkiye Kupası 3,sports,sports,llm
+19,#StajyerUmutlu,political,political,llm
+20,Afganistan'da 25,unclear,unclear,llm
+21,Davut,unclear,unclear,llm
+22,Sungun Babacan,political,political,llm
+23,MeclisVekil İmamlaraKadro,political,political,llm
+24,#StajyerMüjdeyiBekliyor,other,other,llm
+25,Profilimize BakıyolarBunlar,other,other,llm
+26,erkan benli,other,other,llm
+27,#beşiktaşınmaçıvar,sports,sports,llm
+28,#GSvAG,sports,sports,llm
+29,#5NisanAvukatlarGünü,other,other,llm
+30,Yusufeli Barajı,other,other,llm
+31,#elinekolunasahipoltff,sports,sports,llm
+32,#Trabzonspor55Yasında,sports,sports,llm
+33,#öndeyiz,political,political,llm
+34,Zendaya,other,other,llm
+35,#FBvREN,sports,sports,llm
+36,Ultraslan,sports,sports,llm
+37,bilenkazanır sanaaşığım,unclear,unclear,llm
+38,EXO 2ND PRE-RELEASE,other,other,llm
+39,İnsaatMuh Kamuya,political,political,llm
+40,Bölgesel Amatör Lig'e,sports,sports,llm
+41,#Kamuya5binAvukat,political,political,llm
+42,FLOWER MV TEASER,other,other,llm
+43,Nenad Bjelica,sports,sports,llm
+44,Profilime BakanlarıGörüyorum,other,other,llm
+45,#vicdanlıol,other,other,llm
+46,#snkoca5binsosyalcalismaci,political,political,llm
+47,TvitırTT HizmetiVerilir,other,other,llm
+48,Güvenlik,unclear,unclear,llm
+49,#BayiGram,unclear,unclear,llm
+50,Milli,sports,sports,llm
+51,Sanchez,sports,sports,llm
+52,#KasabaDoktoru,other,other,llm
+53,#valerianismaelistifa,sports,sports,llm
+54,Thaisa,sports,sports,llm
+55,ArrrkamaDogru SeyDaa,other,other,llm
+56,Ulus Markalama Forumu,other,other,llm
+57,Yüzonikiye Teşvik,political,political,llm
+58,#PakizeSuda,political,political,llm
+59,Kürtlere,political,political,llm
+60,#Işıkhan2000LereKademe,political,political,llm
+61,Farah Zeynep Abdullah,other,other,llm
+62,#KocaAsistnHekimeSahipÇık,political,political,llm
+63,SnRTE MİLYONLAR AF BEKLİYOR,political,political,llm
+64,#KHKlıTarihiSeçimde,political,political,llm
+65,Gürcan Karakaş,sports,sports,llm
+66,#fbvdk,sports,sports,llm
+67,#ÖsymBekletmeyeHakkınYok,political,political,llm
+68,#WelcomeWeghorst,sports,sports,llm
+69,Rezilsin Fox,other,other,llm
+70,jungkook,other,other,llm
+71,#BedellideTemelEğitimKalkmalı,political,political,llm
+72,Paul Parker,unclear,unclear,llm
+73,#스트레이키즈_CASE143,other,other,llm
+74,#BillurKalkavan,other,other,llm
+75,#Göztepesalonunuistiyor,sports,sports,llm
+76,#TümVARKayıtlarıAcıklansın,sports,sports,llm
+77,#SatılmışSporBasını,sports,sports,llm
+78,#KonferanslarNedenYasaklanıyor,sports,sports,llm
+79,#iyikivarsıneren,political,political,llm
+80,#2ağustosdünyayakışıklılargünü,other,other,llm
+81,#Gaziemir,other,other,llm
+82,Pınar Selek,political,political,llm
+83,Plummer,unclear,unclear,llm
+84,#TemelHaklar,political,political,llm
+85,#CoralEnergy,other,other,llm
+86,#MemuraRefahZammı,political,political,llm
+87,NiceÖdüllere RabiaSoytürk,other,other,llm
+88,Orası Kürdistan,political,political,llm
+89,Skandal Tehdit,unclear,unclear,llm
+90,#GidiyorsunCHP,political,political,llm
+91,Pelikan,other,other,llm
+92,acıtan sorular,unclear,unclear,llm
+93,Nihal Olçok,political,unclear,rule
+94,#PiktesKoopİşsiz,political,political,llm
+95,profilime bakiyorsun,political,political,llm
+96,pkk'lı berivan altan,political,political,llm
+97,Shaktar,sports,sports,llm
+98,Depremin 11,other,other,llm
+99,Cengiz Ünder,sports,sports,llm
+100,ATAK-2,other,other,llm
+101,Adalet Bakanlığı'na,political,political,llm
+102,Bir Olma Vakti,political,political,llm
+103,Perez,sports,sports,llm
+104,#acildeprem,other,other,llm
+105,#BedenEğitimininHakkı,political,political,llm
+106,#karşılıksız,other,other,llm
+107,Tomris Hatun,unclear,unclear,llm
+108,#ŞimdiHukukZamanı,political,political,llm
+109,#EkPDRatamasıSart,political,political,llm
+110,GerçekBu OzMel,other,other,llm
+111,#Voguegala2022XMileApo,other,other,llm
+112,#YüzbinAtamaYoksaOYyok,political,political,llm
+113,YÜKSELİŞ DEVRİ BAŞLADI,other,other,llm
+114,galler,unclear,unclear,llm
+115,#KHKlıSusmayacak,political,political,llm
+116,#KırmızıKartıİptalEtTff,sports,sports,llm
+117,#20YıllıkHezimet,political,political,llm
+118,Meclis,political,political,llm
+119,Torreira,sports,sports,llm
+120,Scottie Wilbekin,sports,sports,llm
+121,#FBvGS,sports,sports,llm
+122,BDDK,political,political,llm
+123,#SuVerimliliği,other,other,llm
+124,#SahipsizEskişehir,political,political,llm
+125,#transfergünlüğü,sports,sports,llm
+126,#FenerinMaçıVar,sports,sports,llm
+127,elleme,unclear,unclear,llm
+128,Giresunspor,sports,sports,llm
+129,#FenerbahçeninNeferi,sports,sports,llm
+130,ateşli pozlar,other,other,llm
+131,Amcıık BilenKazanırUygulaması,other,other,llm
+132,Kardeşlik Seferberliği,political,political,llm
+133,#OGöbekEriyecek,sports,sports,llm
+134,#promosyon,other,other,llm
+135,Değişim,political,political,llm
+136,KamudaOtuzbeş YaşSınırı,political,political,llm
+137,baykemal iibfyesözver,political,political,llm
+138,#EYTliler,political,political,llm
+139,Ayyüce Türkeş,political,political,llm
+140,Ömer Evsen,sports,sports,llm
+141,ukrayna,political,political,llm
+142,#devletaklıvevicdan,political,political,llm
+143,Burası Beşiktaş,sports,sports,llm
+144,tuzak kuruldu,other,other,llm
+145,#OnurŞener,political,political,llm
+146,Ford,other,other,llm
+147,#BeşiktaşYönetimiUyuyor,sports,sports,llm
+148,Hulki,unclear,unclear,llm
+149,#Azhaber,other,other,llm
+150,Fatih Özer,unclear,unclear,llm
+151,#CaiToken,other,other,llm
+152,#fosilümİT,unclear,unclear,llm
+153,#nereyekadar,unclear,unclear,llm
+154,sivasspor,sports,sports,llm
+155,#karşıyaka,other,other,llm
+156,#GörmüyorMusunuz,political,political,llm
+157,#MaaşımaZamŞart,political,political,llm
+158,#BurasıBeşiktaşSeyitAteş,sports,sports,llm
+159,#ManchesterCityInter,sports,sports,llm
+160,TvittırTT HizmetiVerilir,other,other,llm
+161,Çare EhliyetAffı,political,political,llm
+162,#HayırlıCumalar,other,other,llm
+163,Mohammed Kudus,sports,sports,llm
+164,#KORKMUYORUZ,political,political,llm
+165,#AraGüler,other,other,llm
+166,Martinelli,sports,sports,llm
+167,#memurunisteği,political,political,llm
+168,Depremin 3,other,other,llm
+169,Berke Özer,sports,sports,llm
+170,#ADSvKNY,sports,sports,llm
+171,Sinan Ateş,political,political,llm
+172,500Bin Kadro Tamam,political,political,llm
+173,Osmanlı,political,political,llm
+174,#trabzonspor,sports,sports,llm
+175,#FBvFKG,sports,sports,llm
+176,#zorunlucoğrafyadersi,political,political,llm
+177,ustaöğreticiye kadroyuverin,political,political,llm
+178,MutluSonsuz ElSed,sports,sports,llm
+179,saliha,sports,sports,llm
+180,#TakeTwo,other,other,llm
+181,Zkuşağıda Sever,other,other,llm
+182,#RMyEntirety,other,other,llm
+183,Bir Davul 7 Tokmak,other,other,llm
+184,tvittertt hizmetiverilir,political,political,llm
+185,Erdoğanİçin Buradayım,political,political,llm
+186,Galatasaray Adası'na,sports,sports,llm
+187,#MetGala,other,other,llm
+188,karagümrük,sports,sports,llm
+189,Dijital Asansör,other,other,llm
+190,#snoopyceo,sports,sports,llm
+191,#sildi,unclear,unclear,llm
+192,TarihYazdın AdemKılıççı,sports,sports,llm
+193,Aygün Karadoğan,unclear,unclear,llm
+194,buğdaytanesi vizyonda,other,other,llm
+195,tuğba güneş,sports,sports,llm
+196,Cengiz Holding'e,political,political,llm
+197,#رمضان_المبارك,other,other,llm
+198,Yanındayız Amasra,political,political,llm
+199,KÜME DÜŞENLER,other,other,llm
+200,#AntNetworX,other,other,llm
+201,#Cumartesi,other,other,llm
+202,#CüneytYükselKovulsun,sports,sports,llm
+203,#meyhanepilavıyasaklansın,other,other,llm
+204,Ekmek 10,political,political,llm
+205,#KılıçdaroğlunaSoruyoruz,political,political,llm
+206,#PerinçekCNNde,political,political,llm
+207,#MONvTS,sports,sports,llm
+208,Contented,unclear,unclear,llm
+209,OYUNLARI BOZMA ZAMANI,sports,sports,llm
+210,İspanya,sports,sports,llm
+211,#Vaveyla,other,other,llm
+212,#JorgeJesus𓃵,sports,sports,llm
+213,vecihi geliyor,other,other,llm
+214,Dersim,unclear,unclear,llm
+215,#Medicanaölümsaçıyor,other,other,llm
+216,Gabriel Jesus,sports,sports,llm
+217,#NotAlıyorum,other,other,llm
+218,#PevrulKavlaklaYeniden,other,other,llm
+219,Hannah,unclear,unclear,llm
+220,#cumhurbaşkanıerdoğan,political,political,llm
+221,#CumhurbaskanıKILICDAROĞLU,political,political,llm
+222,Beşiktaş'ta Valerien Ismael,sports,sports,llm
+223,#100Süzler,other,other,llm
+224,#BirÖnerimVar,political,political,llm
+225,#garantihesabınıkapat,other,other,llm
+226,#LaledenGSyeOrtalar,sports,sports,llm
+227,#süperligkoçholdingsezonu,sports,sports,llm
+228,#isiasınmüteahhidinerede,political,political,llm
+229,#KonyadaAdaletÖldü,political,political,llm
+230,#50milyar,political,political,llm
+231,Silverdin,unclear,unclear,llm
+232,mahmut cevheri,unclear,unclear,llm
+233,AFAD,political,political,llm
+234,#Sinavsiz25BinMaas,political,political,llm
+235,Murat Soner,unclear,unclear,llm
+236,#NeKadarDoğru,political,political,llm
+237,Saliha,sports,sports,llm
+238,Okaka,sports,sports,llm
+239,#chpnintrolordusu,political,political,llm
+240,Ebubekir Sofuoğlu,sports,sports,llm
+241,#HOBIPALOOZA,other,other,llm
+242,#psikolog,other,other,llm
+243,İnna,other,other,llm
+244,#DayanışmaŞart,other,other,llm
+245,#GSvKG,sports,sports,llm
+246,Livakovic,sports,sports,llm
+247,Son 4,sports,sports,llm
+248,#AnadoludaBayram,political,political,llm
+249,Galler,sports,sports,llm
+250,Depremin 9,other,other,llm
+251,#değişirmi,political,political,llm
+252,#YılmazGüney,other,other,llm
+253,BugünKabinede TaşeronaMüjde,political,political,llm
+254,Belkide Gunesin,other,other,llm
+255,#KararSizinOyStajyerin,political,political,llm
+256,Kaleci,sports,sports,llm
+257,Ziraat Bankkart,other,other,llm
+258,#Soyluİstifa,political,political,llm
+259,#StajyerCirakHakkınıAlacak,political,political,llm
+260,Neslihan Kılıç,unclear,unclear,llm
+261,Oktay Kaynarca,other,other,llm
+262,Kasetçi Sapık,political,political,llm
+263,#TavizVeremeyiz,political,political,llm
+264,mehmet burak torun,sports,sports,llm
+265,#ingilizceye10Binatama,political,political,llm
+266,LeylaBurak Onedioya,other,other,llm
+267,BenSenin YerindeOlsam,other,other,llm
+268,#babyflokirising,other,other,llm
+269,#AdliYıl,political,political,llm
+270,Uluslararası Kadın,other,other,llm
+271,#peachinu,other,other,llm
+272,Leclerc,sports,sports,llm
+273,DenetimliHakkını Verin,political,political,llm
+274,Örgütlü Suç Çetesi Ekşi,political,political,llm
+275,İTTİR GİT CHP,political,political,llm
+276,Roberto Firmino,sports,sports,llm
+277,#MabelMatizHaddiniBil,other,other,llm
+278,Infantino,sports,sports,llm
+279,#BTSWorldCupSong2022,other,other,llm
+280,Tahıl Anlaşması,political,political,llm
+281,#11temmuz1995,political,political,llm
+282,BayKemalBize EhliyetAffıVer,political,political,llm
+283,AsmGrup ElemanınaKadro,political,political,llm
+284,HeySen ÇokGüzelsin,sports,sports,llm
+285,#LezzetineDayanamam,other,other,llm
+286,Belotti,sports,sports,llm
+287,haftanın yalanları,other,other,llm
+288,Bosna Hersek,sports,sports,llm
+289,#iyiKurtuldumhe,other,other,llm
+290,Gündem Erdoğan,political,political,llm
+291,Breanna Stewart,sports,sports,llm
+292,#BanaYalanSöylediniz,political,political,llm
+293,Kemerburgaz Karakolu,political,political,llm
+294,#ofsaytimsi,sports,sports,llm
+295,#ZaferSokakta,sports,sports,llm
+296,Mehmet Burak Torun,sports,sports,llm
+297,Ancelotti,sports,sports,llm
+298,#Metatime,other,other,llm
+299,#KöksalEngür,unclear,unclear,llm
+300,#ErdenAldıFenerAğladı,sports,sports,llm
+301,Buğrahan Tuncer,sports,sports,llm
+302,#FatihTerim𓃵,sports,sports,llm
+303,#yaşakımı,unclear,unclear,llm
+304,#5000veKısmiPesEtmeyecek,political,political,llm
+305,MİLLET YARDIMDA KENETLENDİ,other,other,llm
+306,#diyorlarama,political,political,llm
+307,#EuroLeague,sports,sports,llm
+308,#SemraGüzelHalkınİradesidir,political,political,llm
+309,#10AralıkDünyaİnsanHaklarıGünü,other,other,llm
+310,#Beştepe5000VekısmiyiEkler,political,political,llm
+311,Tuba Karakoç,unclear,unclear,llm
+312,fenerbahçe,sports,sports,llm
+313,#ahlaksızlığadurde,political,political,llm
+314,#F1Testing,sports,sports,llm
+315,#BenBunuUnutamam,other,other,llm
+316,Ahmet Tepe,unclear,unclear,llm
+317,Tam 2,unclear,unclear,llm
+318,#GSvOF,sports,sports,llm
+319,#bennyXBTSXSnoopDogg,other,other,llm
+320,yasin kol,sports,sports,llm
+321,Hoşgeldin Hocam,sports,sports,llm
+322,Yine Başladılar,unclear,unclear,llm
+323,#bukafayla,sports,sports,llm
+324,Donsuz,unclear,unclear,llm
+325,Efsane Savunma,sports,sports,llm
+326,#gsvist,sports,sports,llm
+327,Neymar,sports,sports,llm
+328,Kaka,sports,sports,llm
+329,#HarambahçeKollanıyor,sports,sports,llm
+330,Uyuşturucu Baronlarının,political,political,llm
+331,#Sauron,other,other,llm
+332,Jorge Jesus,sports,sports,llm
+333,#FBvDK,sports,sports,llm
+334,CHP'de 40,political,political,llm
+335,hande,sports,sports,llm
+336,bileenkazanır yarışması,other,other,llm
+337,birazagla gecerbence,other,other,llm
+338,#mügeanlı,other,other,llm
+339,Yatabare,sports,sports,llm
+340,Nazlıcan YANINDAYIZ,other,other,llm
+341,KuşlarAnneme SelamSöyleyin,other,other,llm
+342,#böcükyemiyorumçünkü,political,political,llm
+343,#mertarmağanseninleyiz,other,other,llm
+344,#WeLoveBob,other,other,llm
+345,#HakanŞükürKraldır,sports,sports,llm
+346,#benimisyanım,other,other,llm
+347,Dodurga,unclear,unclear,llm
+348,#ÖğretmenlerİptalBekliyor2,political,political,llm
+349,King Kong,other,other,llm
+350,#TavsiyeEderim,other,other,llm
+351,Avrupa Seks Şampiyonası,other,other,llm
+352,#BiziBırakmaArdaGüler,sports,sports,llm
+353,#benimoyum100binatamaya,political,political,llm
+354,Artem Dzyuba,sports,sports,llm
+355,#HekimlerNerdeAmeliyatYapacak,political,political,llm
+356,Bilen Kazanır,other,other,llm
+357,TÜRKİYE İN AVRUPA OUT,political,political,llm
+358,#Hakliyizkararliyiz,political,political,llm
+359,#20marttayuzyuzekarari,political,political,llm
+360,#Haaland,sports,sports,llm
+361,Görgüsüzlük,unclear,unclear,llm
+362,#gündoğdu,political,political,llm
+363,#SnBilginSüreliKadroya,political,political,llm
+364,Sibel Özdemir,political,unclear,rule
+365,Ankaragücü - Galatasaray,sports,sports,llm
+366,YapıKredi PromosyonumuVer,other,other,llm
+367,#GSvİST,sports,sports,llm
+368,BÜYÜK İFŞA,political,political,llm
+369,Letonya,sports,sports,llm
+370,finalde kazanan,other,other,llm
+371,#ANKvFB,sports,sports,llm
+372,Ezgi Mola,other,other,llm
+373,Zafer Bismillah,political,political,llm
+374,Asrın Dayanışması,political,political,llm
+375,#faşizmehayır,political,political,llm
+376,#ümrvgs,sports,sports,llm
+377,#tekkelimeyle,unclear,unclear,llm
+378,Djokovic,sports,sports,llm
+379,Marketler,political,political,llm
+380,#bekliyorum,unclear,unclear,llm
+381,Yüzyıla Uyanmak,political,political,llm
+382,Brighton,sports,sports,llm
+383,görgüsüz dilan polat,other,other,llm
+384,Aykızın ZamanıYok,other,other,llm
+385,#StajaHakkınıVerin,political,political,llm
+386,yakışıklıadam necipuysal,other,other,llm
+387,#ifşa,other,other,llm
+388,WE LOVE YOU JIMIN,other,other,llm
+389,mehmet aslan,unclear,unclear,llm
+390,#DionexBinance,other,other,llm
+391,#BilimKuruluIstifa,political,political,llm
+392,ÇokUcuzFiyatta TTVerilir,other,other,llm
+393,Erdemoğlu Holding,other,other,llm
+394,#14MartTıpBayramı,other,other,llm
+395,affıçıkarın derdibitirin,political,political,llm
+396,SıfırıncıGün BuAkşamTv8de,other,other,llm
+397,yıldızların altında,other,other,llm
+398,Soğan Fiyatları,other,other,llm
+399,Fazıl,unclear,unclear,llm
+400,Yerli Güç,other,other,llm
+401,enflasyon sıfırlanacak,political,political,llm
+402,Filip Adams,unclear,unclear,llm
+403,Joao Pedro,sports,sports,llm
+404,#Abdiİpekçi,other,other,llm
+405,Sacha Boey,sports,sports,llm
+406,#fbvslv,sports,sports,llm
+407,TFF 1,sports,sports,llm
+408,#BuAkşamTwitterSarıKırmızı,sports,sports,llm
+409,#iaxcNft,other,other,llm
+410,Talisca,sports,sports,llm
+411,#TekFenerbahceTekHedef,sports,sports,llm
+412,#FBvKON,sports,sports,llm
+413,Salih Uçan,sports,sports,llm
+414,osayi,sports,sports,llm
+415,#ENKAZALTİNDAYİM,other,other,llm
+416,#halilkonakcıyalnızdeğildir,political,political,llm
+417,#diyorumki,political,political,llm
+418,#konut,political,political,llm
+419,#NewEraOnMetaverse,other,other,llm
+420,#istvbjk,sports,sports,llm
+421,Koç Sabancı,other,other,llm
+422,ProjeVar BeşYaşYok,political,political,llm
+423,#kulakver,political,political,llm
+424,#FBvHAT,sports,sports,llm
+425,HDP'ye 4,political,political,llm
+426,#EYTdeYasıKabulEtmiyoruz,political,political,llm
+427,#GSvGFK,sports,sports,llm
+428,Boey,sports,sports,llm
+429,#yemeksepeti,other,other,llm
+430,Rugani,sports,sports,llm
+431,Erdoğan Mardine Geliyor,political,political,llm
+432,Hüseyin,unclear,unclear,llm
+433,Çocuklara,unclear,unclear,llm
+434,la pasion turca,other,other,llm
+435,Taha Akgül,sports,sports,llm
+436,#AnaOcağı,political,political,llm
+437,Yaşar Kemal Uğurlu,sports,sports,llm
+438,#SabirTastiZiraate15Bin,political,political,llm
+439,#SaltanatMayıstaBitecek,political,political,llm
+440,Hüseyin Korkmaz,unclear,unclear,llm
+441,#ANITKABİR,other,other,llm
+442,#StajaKapıAralık,political,political,llm
+443,Kurtlar Disarda,other,other,llm
+444,#kenetlenbeşiktaşlı,sports,sports,llm
+445,Hanefi Avcı,sports,sports,llm
+446,dsvecik uzmanlari,political,political,llm
+447,Sneijder,sports,sports,llm
+448,Lebron,sports,sports,llm
+449,#Borsa20SubataKadarKapatılsın,political,political,llm
+450,#ÖğretmenEşitÜcretİstiyor,political,political,llm
+451,#AustrianGP,sports,sports,llm
+452,#mardin,political,political,llm
+453,#GliArmy,sports,sports,llm
+454,Esra SanaAşığım,other,other,llm
+455,#ÜMRvBJK,sports,sports,llm
+456,UcuzaTT Whatsappta,other,other,llm
+457,ArtıkSıra TaşeronaKadro,political,political,llm
+458,ElonMusk DontBeSilly,other,other,llm
+459,EhliyetAffı MilletinEvinde,political,political,llm
+460,#DünyaKanserGünü,other,other,llm
+461,#iOS16,other,other,llm
+462,#kolaydeğil,other,other,llm
+463,#PazarGünüKartala,sports,sports,llm
+464,#TURvCRO,sports,sports,llm
+465,#Tate,other,other,llm
+466,Reus,sports,sports,llm
+467,Asgari Ücret Tespit Komisyonu,political,political,llm
+468,Tahrik,unclear,unclear,llm
+469,salih uçan,sports,sports,llm
+470,Cengiz,sports,sports,llm
+471,#ardahan,other,other,llm
+472,#balıklıgöl,other,other,llm
+473,Big Mac,other,other,llm
+474,Batuhan Şimşek,unclear,unclear,llm
+475,erdoğan yapti,political,political,llm
+476,Alparslan Türkeş,political,political,llm
+477,CoinBar,other,other,llm
+478,OlmazBuİş ElsedFiniş,sports,sports,llm
+479,Mesut Özil,sports,sports,llm
+480,#yskitirazsüresiniuzat,political,political,llm
+481,#YAPTIK,sports,sports,llm
+482,CteDişhekimineKulakVerin,political,political,llm
+483,#BursasporKümeye,sports,sports,llm
+484,Nice 100,other,other,llm
+485,#TSvKON,sports,sports,llm
+486,kimin umrunda,other,other,llm
+487,Burası Kürdistan,political,political,llm
+488,Otel,unclear,unclear,llm
+489,İçeri,other,other,llm
+490,Sonuçlar Açıklandı,unclear,unclear,llm
+491,#imamhatipleronurumuzdur,political,political,llm
+492,#UrumçiKatliamı,political,political,llm
+493,10 Kasım,other,other,llm
+494,Bülent Korkmaz,unclear,unclear,llm
+495,Ruhumunİkizi EkKan,other,other,llm
+496,#AlinurAktaşİstifa,political,political,llm
+497,#22Aralık1914,other,other,llm
+498,Esme,unclear,unclear,llm
+499,Kolundaki,unclear,unclear,llm
+500,#AliBaşkanÇağlarıAl,sports,sports,llm
