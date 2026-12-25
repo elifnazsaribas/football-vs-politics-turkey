@@ -1,24 +1,14 @@
 """
-Draw the sample of topics for hand validation of the labels.
+Create a stratified sample of 500 topics for manual label validation:
+150 political, 150 sports, 150 other and 50 unclear.
 
-Input : data/processed/topics_labeled.csv     (src/combine_labels.py)
-Output: data/validation/validation_sample.xlsx   - the sheet to fill in by hand (blind)
-        data/validation/validation_key.csv       - which category each topic got (do not
-                                                   look at it while labeling)
+Use stratified sampling to ensure enough representation of political and sports topics. Select topics using a hash of their names to make the sampling reproducible.
+Shuffle the topics and hide their predicted labels to avoid bias during manual labeling. Store the predicted labels separately.
 
-The sample is stratified by the final category: 150 political, 150 sports, 150 other
-and 50 unclear topics (500 in total). Equal numbers per category are needed because
-political and sports topics are a minority; a simple random sample would contain too
-few of them to measure their accuracy.
-
-Topics are picked by a hash of their name, not by a random generator. This keeps the
-sample the same even if a few topics are added or removed later.
-
-The sheet does not show the model's labels, so that the hand labels are not
-influenced by them. Topics from all categories are mixed in one shuffled list.
-
-Usage:
-    python src/make_validation_sample.py
+Input: data/processed/topics_labeled.csv
+Outputs:
+    data/validation/validation_sample.xlsx
+    data/validation/validation_key.csv
 """
 
 import hashlib

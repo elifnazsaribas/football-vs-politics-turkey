@@ -36,6 +36,8 @@ N_CONTEXT = 9          # other top-10 topics shown as context
 MAX_RETRIES = 4
 VALID_LABELS = {"political", "sports", "other", "unclear"}
 
+# This is the system prompt that is sent to the LLM once per batch. It contains the labeling instructions and the expected JSON output format.
+
 SYSTEM_PROMPT = """You label Twitter trending topics from Turkey (July 2022 - June 2023). \
 Most topics are in Turkish.
 

@@ -1,21 +1,8 @@
 """
-Rule-based first pass of topic labeling: mark topics that clearly refer to a
-politician or a political party as "political".
-
-This step is designed for HIGH PRECISION, not high recall. It only catches the
-obvious cases. Everything it does not catch is labeled later by the LLM, which
-can also recognize political topics that do not name anyone.
-
-Inputs : data/processed/topics_top10.csv          (made by src/extract_topics.py)
-         data/external/TwitterAccountList.csv     (#Secim2023 political account list)
-Output : data/processed/topics_rule_labels.csv
-
-Added columns:
-    rule_political - True if a rule matched
-    rule_match     - what matched (e.g. "name:Kemal Kılıçdaroğlu", "party:chp")
-
-Usage:
-    python src/rule_labels.py
+Label political topics using rule-based matching and a political account list.
+Focus on high precision by matching explicit references to politicians and political parties. Unmatched topics are labeled later by the LLM.
+Add rule_political to indicate a match and rule_match to record which rule matched.
+Output: data/processed/topics_rule_labels.csv
 """
 
 import re
@@ -87,11 +74,8 @@ NOT_PARTY_WORDS = ("akpinar",)
 
 # Well-known politicians whose surname alone is enough (as the start of a word).
 # Left out on purpose: surnames that are common words or part of common words
-# (Yavaş = slow, İnce = thin, Bahçeli -> Fenerbahçeli / Bahçelievler). These
-# politicians are still caught by their full name.
-# Each surname comes with the politician's first name(s). A topic like
-# "Volkan Babacan" or "Yusuf Erdoğan" (other people with the same surname)
-# is not matched.
+# (Yavaş = slow, İnce = thin, Bahçeli -> Fenerbahçeli / Bahçelievler). These politicians are still caught by their full name.
+# Each surname comes with the politician's first name(s). A topic like "Volkan Babacan" or "Yusuf Erdoğan" (other people with the same surname) is not matched.
 SURNAMES = {
     "erdogan": {"recep", "tayyip"},
     "kilicdaroglu": {"kemal"},

@@ -22,6 +22,7 @@ VAL = ROOT / "data" / "validation"
 CATS = ["political", "sports", "other", "unclear"]
 
 
+# Learned from nlp course, to add random agreement to the observed agreement and get a better measure of inter-rater reliability.:
 def cohen_kappa(a, b):
     observed = (a == b).mean()
     pa, pb = a.value_counts(normalize=True), b.value_counts(normalize=True)
