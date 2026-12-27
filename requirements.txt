@@ -6,3 +6,6 @@ openpyxl
 requests
 lxml
 beautifulsoup4
+statsmodels
+scikit-learn
+lifelines
